@@ -28,4 +28,4 @@ npm start
 2. 使用仓库中的 `render.yaml` 创建 Web Service 和 Postgres
 3. 部署完成后，用手机打开 Render 提供的 `https://*.onrender.com` 链接
 
-Render 免费 Postgres 有 30 天期限，到期前需升级才能继续保存报题数据。
+网页服务使用免费方案。数据库使用付费方案 `0.1c-256mb`，因为每个 Render 工作区只能有一个免费 Postgres。

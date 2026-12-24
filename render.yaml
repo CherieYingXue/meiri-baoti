@@ -1,6 +1,6 @@
 databases:
   - name: baoti-db
-    plan: free
+    plan: 0.1c-256mb
     databaseName: baoti
     user: baoti
 
