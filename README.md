@@ -1,3 +1,31 @@
-# New repo
+# 每日发稿报题
 
-This repo was created by a Cursor cloud agent.
+方便手机使用的每日报题网页。同事用自己的姓名登录后填写稿件题目，所有人都能看到报题人和拟发类别，并可标记已发或删除。
+
+## 功能
+
+- 姓名登录
+- 当天日期与「报题」入口
+- 拟发类别可多选：专特稿线路、新媒体通稿线路、区域国别调研报告、国际部调研报告、昆仑支、伍之管见
+- 题目后显示拟发类别、报题人、「已发」和「删除」
+- 「分类整理」按类别列出题目，同一题目可出现在多个类别下
+- 「按报题顺序」恢复提交顺序
+
+## 本地运行
+
+```bash
+npm install
+npm start
+```
+
+浏览器打开 http://localhost:3000
+
+未设置 `DATABASE_URL` 时，数据保存在本地 `data/baoti.db`。
+
+## 部署到 Render
+
+1. 将本仓库连接到 Render
+2. 使用仓库中的 `render.yaml` 创建 Web Service 和 Postgres
+3. 部署完成后，用手机打开 Render 提供的 `https://*.onrender.com` 链接
+
+Render 免费 Postgres 有 30 天期限，到期前需升级才能继续保存报题数据。
